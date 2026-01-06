@@ -1,0 +1,4 @@
+.DS_Store
+airflow-local/logs/
+**/logs/
+*.log
