@@ -2,3 +2,6 @@
 airflow-local/logs/
 **/logs/
 *.log
+
+.env
+**/.env
